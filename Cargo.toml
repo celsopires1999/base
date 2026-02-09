@@ -1,3 +1,14 @@
 [workspace]
-members = ["common-programming-concepts","guessing_game","howto-derive-macros-present", "structure-related-data", "understanding-ownership", "variables",]
+members = [
+    "bank-example",
+    "bank-example-01",
+    "bank-example-02", "common-collections",
+    "common-programming-concepts",
+    "enums-pattern-matching", "generics",
+    "guessing_game",
+    "howto-derive-macros-present", "lifetimes", "macros", "simple-grep",
+    "structure-related-data", "testcool", "traits",
+    "understanding-ownership",
+    "variables",
+]
 resolver = "2"
